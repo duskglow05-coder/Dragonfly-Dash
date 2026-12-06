@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34">
+  <title>Collectible bug wings-up</title>
+  <ellipse cx="17" cy="17" rx="15" ry="15" fill="#edf7f2"/>
+  <ellipse cx="14" cy="11" rx="5" ry="3" transform="rotate(54.431 14 11)" fill="#accfc3"/>
+  <ellipse cx="21" cy="12" rx="5" ry="3" transform="rotate(-54.431 21 12)" fill="#accfc3"/>
+  <ellipse cx="17" cy="19" rx="7" ry="4.5" fill="#1b858b"/>
+  <ellipse cx="16" cy="19" rx="1.7" ry="4.2" fill="#3d0e29"/>
+  <ellipse cx="22" cy="18" rx="3" ry="3" fill="#3d0e29"/>
+</svg>

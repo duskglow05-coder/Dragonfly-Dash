@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="145" viewBox="0 0 100 145">
+  <title>Upright reeds early</title>
+  <g transform="translate(0 0)"><path d="M 8.3333 145 Q -0.6667 79.75 9.3333 6" fill="none" stroke="#3d0e29" stroke-width="4"/></g>
+  <g transform="translate(0 0)"><ellipse cx="9.3333" cy="7" rx="5" ry="7" fill="#3d0e29"/></g>
+  <g transform="translate(0 0)"><ellipse cx="8.3333" cy="50.75" rx="4" ry="17" transform="rotate(-34.3775 8.3333 50.75)" fill="#1b858b"/></g>
+  <g transform="translate(0 0)"><path d="M 25 145 Q 16 79.75 26 18" fill="none" stroke="#1b858b" stroke-width="4"/></g>
+  <g transform="translate(0 0)"><ellipse cx="26" cy="19" rx="5" ry="7" fill="#3d0e29"/></g>
+  <g transform="translate(0 0)"><ellipse cx="25" cy="62.75" rx="4" ry="17" transform="rotate(34.3775 25 62.75)" fill="#1b858b"/></g>
+  <g transform="translate(0 0)"><path d="M 41.6667 145 Q 32.6667 79.75 42.6667 30" fill="none" stroke="#3d0e29" stroke-width="4"/></g>
+  <g transform="translate(0 0)"><ellipse cx="42.6667" cy="31" rx="5" ry="7" fill="#3d0e29"/></g>
+  <g transform="translate(0 0)"><ellipse cx="41.6667" cy="74.75" rx="4" ry="17" transform="rotate(-34.3775 41.6667 74.75)" fill="#1b858b"/></g>
+  <g transform="translate(0 0)"><path d="M 58.3333 145 Q 49.3333 79.75 59.3333 6" fill="none" stroke="#1b858b" stroke-width="4"/></g>
+  <g transform="translate(0 0)"><ellipse cx="59.3333" cy="7" rx="5" ry="7" fill="#3d0e29"/></g>
+  <g transform="translate(0 0)"><ellipse cx="58.3333" cy="50.75" rx="4" ry="17" transform="rotate(34.3775 58.3333 50.75)" fill="#1b858b"/></g>
+  <g transform="translate(0 0)"><path d="M 75 145 Q 66 79.75 76 18" fill="none" stroke="#3d0e29" stroke-width="4"/></g>
+  <g transform="translate(0 0)"><ellipse cx="76" cy="19" rx="5" ry="7" fill="#3d0e29"/></g>
+  <g transform="translate(0 0)"><ellipse cx="75" cy="62.75" rx="4" ry="17" transform="rotate(-34.3775 75 62.75)" fill="#1b858b"/></g>
+  <g transform="translate(0 0)"><path d="M 91.6667 145 Q 82.6667 79.75 92.6667 30" fill="none" stroke="#1b858b" stroke-width="4"/></g>
+  <g transform="translate(0 0)"><ellipse cx="92.6667" cy="31" rx="5" ry="7" fill="#3d0e29"/></g>
+  <g transform="translate(0 0)"><ellipse cx="91.6667" cy="74.75" rx="4" ry="17" transform="rotate(34.3775 91.6667 74.75)" fill="#1b858b"/></g>
+</svg>

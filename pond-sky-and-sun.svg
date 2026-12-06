@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+  <title>Sky and sun</title>
+  <defs><linearGradient id="gradient-0" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="403.2"><stop offset="0" stop-color="#accfc3"/><stop offset="1" stop-color="#d9eae3"/></linearGradient>
+<linearGradient id="gradient-1" gradientUnits="userSpaceOnUse" x1="0" y1="403.2" x2="0" y2="480"><stop offset="0" stop-color="#63b2a1"/><stop offset="1" stop-color="#1b858b"/></linearGradient></defs>
+  <rect x="0" y="0" width="960" height="403.2" fill="url(#gradient-0)"/>
+  <ellipse cx="758.4" cy="110.4" rx="48" ry="48" fill="#edf7f2"/>
+</svg>

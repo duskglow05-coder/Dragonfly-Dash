@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="32" viewBox="0 0 960 32">
+  <title>Bird swoop warning</title>
+  <rect y="27" width="960" height="4" fill="#ae1826"/>
+  <rect x="790" width="160" height="24" fill="#ae1826"/>
+  <text x="803" y="18" fill="#edf7f2" font-family="system-ui, sans-serif" font-size="16" font-weight="bold">Bird incoming</text>
+</svg>

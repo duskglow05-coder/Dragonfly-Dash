@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+  <title>Scrolling clouds and distant shoreline</title>
+  <defs><clipPath id="above-water"><rect width="960" height="403.2"/></clipPath></defs>
+  <g clip-path="url(#above-water)">
+  <ellipse cx="-155" cy="129.6" rx="44" ry="10" fill="#e2f0ea"/>
+  <ellipse cx="-131" cy="120" rx="24" ry="13" fill="#e2f0ea"/>
+  <ellipse cx="-240" cy="403.2" rx="153" ry="48" fill="#83bfb1"/>
+  <ellipse cx="-130" cy="408.2" rx="135" ry="32" fill="#63b2a1"/>
+  <ellipse cx="85" cy="129.6" rx="44" ry="10" fill="#e2f0ea"/>
+  <ellipse cx="109" cy="120" rx="24" ry="13" fill="#e2f0ea"/>
+  <ellipse cx="0" cy="403.2" rx="153" ry="48" fill="#83bfb1"/>
+  <ellipse cx="110" cy="408.2" rx="135" ry="32" fill="#63b2a1"/>
+  <ellipse cx="325" cy="129.6" rx="44" ry="10" fill="#e2f0ea"/>
+  <ellipse cx="349" cy="120" rx="24" ry="13" fill="#e2f0ea"/>
+  <ellipse cx="240" cy="403.2" rx="153" ry="48" fill="#83bfb1"/>
+  <ellipse cx="350" cy="408.2" rx="135" ry="32" fill="#63b2a1"/>
+  <ellipse cx="565" cy="129.6" rx="44" ry="10" fill="#e2f0ea"/>
+  <ellipse cx="589" cy="120" rx="24" ry="13" fill="#e2f0ea"/>
+  <ellipse cx="480" cy="403.2" rx="153" ry="48" fill="#83bfb1"/>
+  <ellipse cx="590" cy="408.2" rx="135" ry="32" fill="#63b2a1"/>
+  <ellipse cx="805" cy="129.6" rx="44" ry="10" fill="#e2f0ea"/>
+  <ellipse cx="829" cy="120" rx="24" ry="13" fill="#e2f0ea"/>
+  <ellipse cx="720" cy="403.2" rx="153" ry="48" fill="#83bfb1"/>
+  <ellipse cx="830" cy="408.2" rx="135" ry="32" fill="#63b2a1"/>
+  <ellipse cx="1045" cy="129.6" rx="44" ry="10" fill="#e2f0ea"/>
+  <ellipse cx="1069" cy="120" rx="24" ry="13" fill="#e2f0ea"/>
+  <ellipse cx="960" cy="403.2" rx="153" ry="48" fill="#83bfb1"/>
+  <ellipse cx="1070" cy="408.2" rx="135" ry="32" fill="#63b2a1"/>
+  <ellipse cx="1285" cy="129.6" rx="44" ry="10" fill="#e2f0ea"/>
+  <ellipse cx="1309" cy="120" rx="24" ry="13" fill="#e2f0ea"/>
+  <ellipse cx="1200" cy="403.2" rx="153" ry="48" fill="#83bfb1"/>
+  <ellipse cx="1310" cy="408.2" rx="135" ry="32" fill="#63b2a1"/>
+  </g>
+</svg>
